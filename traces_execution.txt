@@ -1,0 +1,98 @@
+
+=== PARTIE 2 : ETATS ET ENCAPSULATION ===
+[ID #1] Poste de travail | SN: T-001 | HP ProBook (2024)
+Etat: En service | Prix achat: 8000.00 DH | Maintenance/an: 400.00 DH
+Details: OS=Windows 11 | RAM=16 Go | Utilisateur=Non affecte
+[ID #2] Serveur | SN: T-002 | Dell R250 (2024)
+Etat: En service | Prix achat: 20000.00 DH | Maintenance/an: 2000.00 DH
+Details: CPU=8 coeurs | Stockage=2.00 To | Virtualise=Non
+#1 -> En maintenance
+#1 -> Hors service
+Refuse (#1) : Equipement reforme : changement d'etat interdit
+
+=== PARTIE 4 : CALCULS DE MAINTENANCE ===
+Poste hors service   : 0.00 DH (attendu 0.00)
+Serveur 8 coeurs     : 2000.00 DH (attendu 2000.00)
+Serveur 32 coeurs    : 2240.00 DH (attendu 2240.00)
+Reseau 1 Gbps        : 140.00 DH (attendu 140.00)
+
+=== CAS LIMITES : DONNEES INVALIDES ===
+Rejete : Le prix d'achat doit etre strictement positif
+Rejete : Numero de serie vide
+Rejete : Le prix d'achat doit etre strictement positif
+
+=== PARTIE 3 : CYCLE DE VIE ===
+Avant le bloc : 0
+Original #5, copie #6
+Dans le bloc  : 3
+  [trace] destruction de l'equipement #7
+  [trace] destruction de l'equipement #6
+  [trace] destruction de l'equipement #5
+Apres le bloc : 0
+
+=== PARTIE 6 : SCENARIO COMPLET ===
+Ajout d'un numero de serie existant : rejete
+Utilisateur affecte au poste #8
+#10 -> En maintenance
+#12 -> Hors service
+Maintenance apres reforme : 0.00 DH
+Refuse (#12) : Equipement reforme : changement d'etat interdit
+Recherche SN HPE-SRV-104 : trouve
+
+=== INVENTAIRE COMPLET DU PARC INFORMATIQUE ===
+[ID #8] Poste de travail | SN: DELL-2024-001 | Dell Latitude 5540 (2024)
+Etat: En service | Prix achat: 14000.00 DH | Maintenance/an: 725.00 DH
+Details: OS=Ubuntu 24.04 LTS | RAM=64 Go | Utilisateur=M. Ben Abdellah
+--------------------------------------------------------------------------------
+[ID #9] Poste de travail | SN: LEN-2025-014 | Lenovo ThinkPad T14 (2025)
+Etat: En service | Prix achat: 11000.00 DH | Maintenance/an: 550.00 DH
+Details: OS=Windows 11 | RAM=16 Go | Utilisateur=Non affecte
+--------------------------------------------------------------------------------
+[ID #10] Serveur | SN: HPE-SRV-104 | HPE ProLiant DL380 (2023)
+Etat: En maintenance | Prix achat: 65000.00 DH | Maintenance/an: 6740.00 DH
+Details: CPU=32 coeurs | Stockage=8.00 To | Virtualise=Oui
+--------------------------------------------------------------------------------
+[ID #11] Serveur | SN: DELL-SRV-207 | Dell PowerEdge R450 (2022)
+Etat: En service | Prix achat: 48000.00 DH | Maintenance/an: 4800.00 DH
+Details: CPU=16 coeurs | Stockage=4.00 To | Virtualise=Non
+--------------------------------------------------------------------------------
+[ID #12] Equipement reseau | SN: CSCO-SW-09 | Cisco Catalyst 9200 (2022)
+Etat: Hors service | Prix achat: 22000.00 DH | Maintenance/an: 0.00 DH
+Details: Ports=48 | Debit=10.00 Gbps | IP Admin=192.168.10.1
+--------------------------------------------------------------------------------
+[ID #13] Equipement reseau | SN: UBNT-AP-31 | Ubiquiti U6 Pro (2024)
+Etat: En service | Prix achat: 1800.00 DH | Maintenance/an: 126.00 DH
+Details: Ports=1 | Debit=2.50 Gbps | IP Admin=192.168.10.20
+--------------------------------------------------------------------------------
+
+=== EQUIPEMENTS EN SERVICE ===
+[ID #8] Poste de travail | SN: DELL-2024-001 | Dell Latitude 5540 (2024)
+Etat: En service | Prix achat: 14000.00 DH | Maintenance/an: 725.00 DH
+Details: OS=Ubuntu 24.04 LTS | RAM=64 Go | Utilisateur=M. Ben Abdellah
+--------------------------------------------------------------------------------
+[ID #9] Poste de travail | SN: LEN-2025-014 | Lenovo ThinkPad T14 (2025)
+Etat: En service | Prix achat: 11000.00 DH | Maintenance/an: 550.00 DH
+Details: OS=Windows 11 | RAM=16 Go | Utilisateur=Non affecte
+--------------------------------------------------------------------------------
+[ID #11] Serveur | SN: DELL-SRV-207 | Dell PowerEdge R450 (2022)
+Etat: En service | Prix achat: 48000.00 DH | Maintenance/an: 4800.00 DH
+Details: CPU=16 coeurs | Stockage=4.00 To | Virtualise=Non
+--------------------------------------------------------------------------------
+[ID #13] Equipement reseau | SN: UBNT-AP-31 | Ubiquiti U6 Pro (2024)
+Etat: En service | Prix achat: 1800.00 DH | Maintenance/an: 126.00 DH
+Details: Ports=1 | Debit=2.50 Gbps | IP Admin=192.168.10.20
+--------------------------------------------------------------------------------
+
+=== RECAPITULATIF FINANCIER ===
+Nombre total d'equipements actifs en memoire : 6
+Cout total d'acquisition du parc : 161800.00 DH
+Cout annuel global de maintenance : 12941.00 DH
+
+=== SUPPRESSION ===
+Suppression #9 : OK
+Suppression #999 : introuvable
+Nombre total d'equipements actifs en memoire : 5
+Cout total d'acquisition du parc : 150800.00 DH
+Cout annuel global de maintenance : 12391.00 DH
+
+Equipements restants en memoire : 0

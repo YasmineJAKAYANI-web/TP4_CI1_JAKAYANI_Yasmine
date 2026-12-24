@@ -1,0 +1,24 @@
+                  +--------------------------------------+
+                  |      <<abstraite>> Equipement        |
+                  |--------------------------------------|
+                  | - id, numeroSerie, marque, modele    |
+                  | - anneeAcquisition, prixAchat, etat  |
+                  | - prochainId, nbEquipementsActifs    |  (statiques)
+                  |--------------------------------------|
+                  | + changerEtat()                      |
+                  | + calculerCoutMaintenance() = 0      |
+                  | + getCategorie() = 0                 |
+                  | + afficherInfos() virtual            |
+                  +------------------^-------------------+
+                                     |  heritage public
+          +--------------------------+---------------------------+
+          |                          |                           |
+ +------------------+      +-------------------+      +----------------------+
+ |   PosteTravail   |      |      Serveur      |      |   EquipementReseau   |
+ | - os             |      | - nbCoeurs        |      | - nbPorts            |
+ | - ramGo          |      | - stockageTo      |      | - debitGbps          |
+ | - utilisateur    |      | - estVirtualise   |      | - adresseIP          |
+ +------------------+      +-------------------+      +----------------------+
+
+ ParcInformatique  <>------ 0..* Equipement
+ (composition : vector<unique_ptr<Equipement>>, le parc possede les objets)

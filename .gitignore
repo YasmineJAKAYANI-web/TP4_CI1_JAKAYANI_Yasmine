@@ -1,0 +1,6 @@
+*.o
+*.exe
+gestion_parc
+.vscode/
+
+.vscode/
